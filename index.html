@@ -162,6 +162,24 @@
             object-position: center;
         }
 
+        .contact-details {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 22px;
+            margin-top: 12px;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            font-weight: 600;
+            position: relative;
+            z-index: 2;
+        }
+        .contact-details span {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .contact-details i { color: var(--primary); }
+
         .action-bar {
             display: flex;
             gap: 12px;
@@ -426,6 +444,7 @@
             .user-profile h1 { font-size: 1.4rem !important; }
             .user-profile .tagline { font-size: 0.88rem !important; margin-bottom: 4px !important; }
             .user-profile .address { font-size: 0.8rem !important; }
+            .contact-details { font-size: 0.72rem !important; gap: 4px 14px !important; margin-top: 5px !important; }
             .fade-up { opacity: 1 !important; transform: none !important; }
         }
     </style>
@@ -443,11 +462,15 @@
                         <i class="fa-solid fa-location-dot"></i>
                         <span>Khilgaon Chowdhuripara, Dhaka-1219</span>
                     </div>
+                    <div class="contact-details">
+                        <span><i class="fa-solid fa-envelope"></i> Kuntolhasan2004@gmail.com</span>
+                        <span><i class="fa-solid fa-phone"></i> +880 1568-413965</span>
+                    </div>
                 </div>
 
                 <!-- Updated Photo Path -->
                 <div class="photo-container">
-                    <img src="./img11.jpeg" alt="Abid Hasan Kuntol">
+                    <img src="data:image/jpeg;base64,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" alt="Abid Hasan Kuntol">
                 </div>
             </div>
 
@@ -457,7 +480,7 @@
                     <i class="fa-solid fa-phone"></i> Phone Call
                 </a>
 
-                <a href="javascript:void(0)" onclick="smartEmailOpen('kuntolhasan@gmail.com')" class="btn btn-email">
+                <a href="javascript:void(0)" onclick="smartEmailOpen('Kuntolhasan2004@gmail.com')" class="btn btn-email">
                     <i class="fa-solid fa-envelope"></i> Send Email
                 </a>
 
@@ -500,7 +523,7 @@
                         </div>
                         <ul class="job-list">
                             <li>Managed customer inquiries through Facebook, WhatsApp, and phone channels.</li>
-                            <li>Led and supervised a team of online moderators, coordinating daily tasks and monitoring team performance.</li>
+                            <li>Lead and supervise a team of online moderators, coordinating daily tasks and monitoring team performance.</li>
                             <li>Managed customer relationships, supported sales operations, and reviewed customer and operational data.</li>
                         </ul>
                     </div>
